@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Datenschutzerklärung der SV Motor Zeitz App">
+  <title>Datenschutzerklärung – SV Motor Zeitz App</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      color: #17171a;
+      background: #f4f3f1;
+    }
+
+    body {
+      box-sizing: border-box;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 32px 20px 56px;
+      line-height: 1.65;
+    }
+
+    h1, h2 {
+      line-height: 1.2;
+    }
+
+    h1 {
+      font-size: clamp(1.8rem, 5vw, 2.4rem);
+    }
+
+    h2 {
+      margin-top: 2rem;
+      font-size: 1.25rem;
+    }
+
+    a {
+      color: #a50d27;
+      overflow-wrap: anywhere;
+    }
+
+    .updated {
+      color: #66666e;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Datenschutzerklärung</h1>
+    <p class="updated">Stand: 21. Dezember 2026</p>
+
+    <h2>Verantwortlicher</h2>
+    <p>SV Motor Zeitz e.V. · Ansprechpartner: Eric Schöbel · Platanenweg 31C, 06712 Zeitz · Datenschutzkontakt: <a href="mailto:eric.schoebel@gmx.de">eric.schoebel@gmx.de</a></p>
+
+    <h2>Welche Daten verarbeitet die App?</h2>
+    <ul>
+      <li><strong>Vereinsinhalte:</strong> News, Trainingszeiten, Historie, Spielplan, Tabelle und Kontaktangaben werden angezeigt. Inhalte werden aus Supabase oder FuPa geladen.</li>
+      <li><strong>Quiz-Bestenliste:</strong> Wenn du ein Ergebnis einträgst, werden der von dir gewählte Name (bis 30 Zeichen) und Punktestand gespeichert und öffentlich in der Bestenliste angezeigt. Die Teilnahme ist freiwillig; du kannst ein Pseudonym verwenden. In der Browser-Vorschau wird der Eintrag lokal auf dem Gerät gespeichert.</li>
+      <li><strong>Adminbereich:</strong> Für die Anmeldung wird die E-Mail-Adresse an Supabase Auth übermittelt. Die App speichert das Passwort nicht in ihrer eigenen Datenbank; Sitzungstoken werden während der Laufzeit im Arbeitsspeicher gehalten.</li>
+      <li><strong>News-Bilder:</strong> Von Admins ausgewählte Bilder werden in einem öffentlichen Supabase-Storage-Bereich gespeichert und können über ihre öffentliche Adresse von anderen abgerufen werden. Personen dürfen nur mit entsprechender Berechtigung abgebildet und veröffentlicht werden.</li>
+      <li><strong>Lokaler Speicher:</strong> Die App hält geladene öffentliche Inhalte und Einstellungen, den Quiz-Bestwert und den Stand der zuletzt gesehenen Neuigkeiten auf dem Gerät vor. Diese Daten bleiben dort, bis App-Daten gelöscht oder die App deinstalliert wird.</li>
+    </ul>
+
+    <h2>Supabase und FuPa</h2>
+    <p>Die App verbindet sich für Inhalte, Bestenliste, Admin-Anmeldung und News-Bilder mit Supabase. Die primäre Datenbank und ihre Backups liegen laut Projekteinstellung in „West EU (Ireland)“. Projektmetadaten, technische Protokolle und Supportdaten können laut Supabase auch an anderen Standorten verarbeitet werden. Weitere Informationen: <a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">Datenschutz bei Supabase</a> und <a href="https://supabase.com/legal/customer-resources/data-processing-addendum" target="_blank" rel="noopener noreferrer">Supabase Data Processing Addendum</a>.</p>
+    <p>Die FuPa-Widgets werden geladen, sobald du den Bereich „Spiele“ öffnest. Dabei wird eine Verbindung zu FuPa hergestellt; insbesondere IP-Adresse, Zeitpunkt und technische Anfrageinformationen können übermittelt werden. Für die Verarbeitung durch FuPa gilt zusätzlich deren <a href="https://www.fupa.net/about/privacy-policy" target="_blank" rel="noopener noreferrer">Datenschutzerklärung</a>.</p>
+    <p>Links zu FUSSBALL.DE und anderen externen Seiten werden erst geöffnet, wenn du sie antippst. Ab dann gelten die Datenschutzbestimmungen des jeweiligen Anbieters.</p>
+
+    <h2>Zwecke, Rechtsgrundlage und Speicherdauer</h2>
+    <p>Der Verein verarbeitet Daten, um die Fußball-App, Vereinsinformationen, das freiwillige Quiz und den geschützten Adminbereich bereitzustellen und zu verwalten. Als Rechtsgrundlage wird das berechtigte Interesse des Vereins an diesen Funktionen nach Art. 6 Abs. 1 lit. f DSGVO zugrunde gelegt. Der Verein muss die Interessenabwägung, insbesondere für die FuPa-Einbindung, prüfen und dokumentieren.</p>
+    <p>Öffentliche News, Bilder und Bestenlisten-Einträge bleiben gespeichert, bis Admins sie löschen. Admin-Konten werden entfernt, wenn der Zugang nicht mehr benötigt wird. Technische Protokolle unterliegen den Speicherfristen der jeweiligen Anbieter.</p>
+    <p>Die App verwendet selbst keine Werbe- oder Analyse-Dienste.</p>
+
+    <h2>Deine Rechte</h2>
+    <p>Du kannst dich unter <a href="mailto:eric.schoebel@gmx.de">eric.schoebel@gmx.de</a> an den Datenschutzkontakt wenden, um Auskunft, Berichtigung, Löschung, Einschränkung oder Datenübertragbarkeit zu verlangen oder der Verarbeitung zu widersprechen. Außerdem kannst du dich bei der <a href="https://datenschutz.sachsen-anhalt.de/" target="_blank" rel="noopener noreferrer">Landesbeauftragten für den Datenschutz Sachsen-Anhalt</a> beschweren.</p>
+  </main>
+</body>
+</html>
